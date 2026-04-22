@@ -1,0 +1,60 @@
+{
+  "company_name": "AutoStream",
+  "product_name": "Infix",
+  "pricing": {
+    "Basic": {
+      "cost": "$29/month",
+      "features": [
+        "10 videos per month",
+        "720p HD resolution",
+        "5 social profiles",
+        "Basic analytics",
+        "100 scheduled posts"
+      ],
+      "best_for": "Individual creators starting their journey."
+    },
+    "Pro": {
+      "cost": "$79/month",
+      "features": [
+        "Unlimited videos",
+        "4K Ultra HD resolution",
+        "AI-generated captions & subtitles",
+        "Unlimited social profiles",
+        "Advanced AI analytics",
+        "24/7 Priority support"
+      ],
+      "best_for": "Professional agencies and high-volume creators."
+    }
+  },
+  "refund_policy": {
+    "period": "7 days",
+    "details": "Full refund if requested within 7 days of purchase. No refunds are processed after this one-week window.",
+    "guarantee": "14-day money-back guarantee for first-time users unsatisfied with service quality."
+  },
+  "technical_specs": {
+    "ai_features": [
+      "Auto-zoom into key actions",
+      "Filler word removal (um, uh, etc.)",
+      "One-click multi-platform resizing (9:16 for Reels, 16:9 for YouTube)",
+      "Lifelike AI voiceovers in 20+ languages"
+    ],
+    "export_formats": [
+      "MP4",
+      "MOV",
+      "GIF",
+      "SRT (for captions)"
+    ],
+    "supported_platforms": [
+      "YouTube",
+      "Instagram",
+      "TikTok",
+      "Twitter",
+      "LinkedIn"
+    ]
+  },
+  "frequently_asked_questions": {
+    "collaboration": "Pro plan users can invite up to 3 team members to a shared workspace.",
+    "trial": "We offer a 14-day free trial on the Essential/Basic tier features.",
+    "security": "All data is encrypted and we do not use your private videos to train our AI models."
+  }
+}

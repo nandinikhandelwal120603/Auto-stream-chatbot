@@ -1,0 +1,15 @@
+.env
+.env.example
+venv/
+venv313/
+__pycache__/
+*.pyc
+.DS_Store
+customer_leads.csv
+test_tts.mp3
+test_async.mp3
+list_models.py
+list_models_v2.py
+test_llm.py
+test_llm_tools.py
+.vscode/
